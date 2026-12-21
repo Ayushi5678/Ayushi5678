@@ -1,16 +1,56 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Ayushi Khare</h1>
 
-<!--
-**Ayushi5678/Ayushi5678** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Aspiring Investment Banking Professional | Finance Enthusiast
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+
+- 🎓 Bachelor of Commerce Graduate from Bundelkhand University.
+- 📊 Completed Certified Investment Banking Operations Professional (CIBOP) from Imarticus Learning.
+- 💼 Interested in Investment Banking, Financial Services and Banking Operations.
+- 📈 Learning financial analysis, banking operations and financial markets.
+- 🏦 Explored banking and investment banking through JP Morgan and PNC job simulations.
+- 🔍 Interested in AML, KYC and financial documentation.
+
+### 🛠️ Skills
+
+- Microsoft Excel
+- MS Office
+- Investment Banking Operations
+- Financial Accounting
+- Financial Documentation
+- AML & KYC Concepts
+- Customer Due Diligence (CDD)
+- Analytical Thinking
+
+### 📚 Projects & Learning
+
+- JP Morgan – Investment Banking Job Simulation
+- PNC – Financial Services and Banking Job Simulation
+- State Street – AML Compliance Case Study
+
+### 📜 Certifications
+
+- Certified Investment Banking Operations Professional (CIBOP)
+- Microsoft Excel: Beginner to Advanced
+- Advanced Diploma in Financial Accounting
+- Fundamentals of Financial Markets
+
+### 🎯 Career Interests
+
+Investment Banking | Financial Analysis | Banking Operations | Financial Markets
+
+---
+
+### 🤝 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile link here.
+- Email: ayushikhare60@gmail.com
+
+---
+<p align="center">
+  Thank you for visiting my profile! 😊
+</p>
