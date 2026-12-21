@@ -47,7 +47,7 @@ Investment Banking | Financial Analysis | Banking Operations | Financial Markets
 
 ### 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile link here.
+- LinkedIn: www.linkedin.com/in/ayushi-khare-5b8077381.
 - Email: ayushikhare60@gmail.com
 
 ---
